@@ -1,0 +1,1 @@
+scoreboard objectives add warden_with_loot dummy
